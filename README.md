@@ -106,15 +106,6 @@ respect sequential request spacing. Normal launches use the prepared
 The existing PDF report draft describes the earlier schematic network and
 must be revised to reflect this implementation before submission.
 
-## Team
-
-| Name | Student ID | Contribution |
-|------|-----------|-------------|
-|      |           |             |
-|      |           |             |
-|      |           |             |
-|      |           |             |
-
 ## License
 
 This project is for academic purposes only (Swinburne University of Technology).
